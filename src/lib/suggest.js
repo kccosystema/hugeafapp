@@ -128,17 +128,31 @@ export function popularForGroup(all, group, excludeNames = new Set(), max = 10) 
     .slice(0, max)
 }
 
+function youtubeIdOf(url) {
+  const m = url && url.match(/(?:youtu\.be\/|[?&]v=|embed\/)([\w-]{11})/)
+  return m ? m[1] : null
+}
 function hasYouTube(url) {
-  return !!(url && /(?:youtu\.be\/|[?&]v=|embed\/)([\w-]{11})/.test(url))
+  return !!youtubeIdOf(url)
 }
 
 // A varied set of exercises that have a demo video — round-robin across muscle
 // groups, compound/free-weight first — for the Home "Exercise videos" row.
+// Deduped so each movement (by name) and each clip (by video id) appears once,
+// even when the catalog has repeated rows or two entries share a video.
 export function videoPicks(all, max = 12) {
   if (!Array.isArray(all)) return []
+  const norm = (s) => (s || '').trim().toLowerCase()
+  const seenName = new Set()
+  const seenVid = new Set()
   const byGroup = {}
   for (const e of all) {
-    if (!hasYouTube(e.video)) continue
+    const vid = youtubeIdOf(e.video)
+    if (!vid) continue
+    const nk = norm(e.name)
+    if (seenName.has(nk) || seenVid.has(vid)) continue
+    seenName.add(nk)
+    seenVid.add(vid)
     const g = majorGroup(e.muscle) || 'Other'
     ;(byGroup[g] = byGroup[g] || []).push(e)
   }
