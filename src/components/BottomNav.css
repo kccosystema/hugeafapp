@@ -52,7 +52,7 @@
   justify-content: center;
   font-size: 31px;
   font-weight: 300;
-  box-shadow: 0 8px 20px rgba(218, 42, 36, 0.5);
+  box-shadow: 0 8px 20px rgba(240, 95, 74, 0.5);
   transition: transform 0.12s;
 }
 .nav-fab:active .nav-fab-circle { transform: scale(0.92); }

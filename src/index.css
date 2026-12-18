@@ -1,19 +1,58 @@
+/* ---------- self-hosted fonts (bundled + SW-precached for offline PWA) ---------- */
+/* Custom poster display face — mixed-case on purpose; never uppercase this one. */
+@font-face { font-family: 'HugeAF Block'; src: url('/assets/fonts/hugeaf-block.woff2') format('woff2'); font-display: swap; }
+
+@font-face { font-family: 'Saira Condensed'; font-style: normal; font-weight: 600; font-display: swap; src: url('/assets/fonts/SairaCondensed-600.woff2') format('woff2'); }
+@font-face { font-family: 'Saira Condensed'; font-style: normal; font-weight: 700; font-display: swap; src: url('/assets/fonts/SairaCondensed-700.woff2') format('woff2'); }
+@font-face { font-family: 'Saira Condensed'; font-style: normal; font-weight: 800; font-display: swap; src: url('/assets/fonts/SairaCondensed-800.woff2') format('woff2'); }
+@font-face { font-family: 'Saira Condensed'; font-style: normal; font-weight: 900; font-display: swap; src: url('/assets/fonts/SairaCondensed-900.woff2') format('woff2'); }
+
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 400; font-display: swap; src: url('/assets/fonts/Archivo-400.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 500; font-display: swap; src: url('/assets/fonts/Archivo-500.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 600; font-display: swap; src: url('/assets/fonts/Archivo-600.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 700; font-display: swap; src: url('/assets/fonts/Archivo-700.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo'; font-style: italic; font-weight: 700; font-display: swap; src: url('/assets/fonts/Archivo-700i.woff2') format('woff2'); }
+
 :root {
-  /* HugeAF dark brand */
-  --bg: #0B0A0D;
-  --surface: #18161C;
-  --surface-2: #222028;
-  --line: rgba(255, 255, 255, 0.07);
-  --line-soft: rgba(255, 255, 255, 0.05);
-  --text: #ffffff;
-  --text-dim: #8a8698;
-  --text-faint: #6f6c77;
-  --accent: #DA2A24;
-  --accent-soft: #FF7A6B;
-  --accent-tint: #2A0D0B;
+  /* HugeAF — painted-gym palette (matches the marketing site) */
+  --bg: #1B1A20;
+  --wall: #211F27;
+  --surface: #26252D;
+  --surface-2: #34323C;
+  --ink: #131217;
+  --bone: #E9E6DC;
+  --line: rgba(233, 230, 220, 0.14);
+  --line-soft: rgba(233, 230, 220, 0.09);
+  --text: #F4F2EA;
+  --text-dim: #B5B1BC;
+  --text-faint: #8F8B98;
+
+  /* orange — primary accent (replaces the old red everywhere) */
+  --accent: #F05F4A;
+  --accent-hover: #FF7D67;
+  --accent-pressed: #C9452F;
+  --accent-soft: #FF7D67;
+  --accent-tint: #2E1813;
+  --accent-dark: #C9452F;
+
+  /* teal — second accent (section labels, checkmarks, progress) */
+  --teal: #35CDB0;
+  --teal-lt: #96E8D6;
+  --teal-deep: #17393A;
+
+  /* occasional full-bleed feature background only */
+  --wall-orange: #F0812F;
+
+  /* sweat water (kept blue, intentionally) */
+  --w1: #7DD3FC;
+  --w2: #38BDF8;
+  --w3: #0EA5C4;
+
   --nav-h: 82px;
 
-  --font-display: 'Saira Condensed', system-ui, sans-serif;
+  /* fonts: block = big poster headlines & numbers; display = Saira; body = Archivo */
+  --font-block: 'HugeAF Block', 'Saira Condensed', 'Arial Narrow', sans-serif;
+  --font-display: 'Saira Condensed', 'Arial Narrow', system-ui, sans-serif;
   --font-body: 'Archivo', system-ui, sans-serif;
 }
 
@@ -23,7 +62,7 @@ html, body, #root { height: 100%; }
 
 body {
   margin: 0;
-  background: #000;
+  background: var(--ink);
   color: var(--text);
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
@@ -48,11 +87,34 @@ img { display: block; }
 .scrl::-webkit-scrollbar { display: none; }
 .scrl { scrollbar-width: none; }
 
+/* Big poster headlines & numbers — the custom block face.
+   Mixed-case on purpose; do NOT uppercase (repeated letters would look stamped). */
 .h-display {
-  font-family: var(--font-display);
-  font-weight: 900;
-  text-transform: uppercase;
-  letter-spacing: 0.01em;
+  font-family: var(--font-block);
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+  line-height: 0.9;
+}
+
+/* ---------- Block face on big poster headlines (mixed-case, bone) ----------
+   Centralized so the theme lives in one place. Logo + avatar initials stay Saira. */
+.hero-title, .hero-sub, .suggest-title, .wk-sum-title, .da-title, .da-done-title,
+.ob-title, .ob-welcome-title, .ob-complete-title, .pf-name, .gc-title, .bl-title,
+.ch-title, .fg-title, .chd-title, .t3-title, .prog-title, .pg-title, .ex-title,
+.stub-title, .login-headline, .exd-name, .prd-name, .ba-title {
+  font-family: var(--font-block) !important;
+  font-weight: 400 !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  line-height: 0.92;
+  color: var(--bone);
+}
+
+/* Block face on the big numbers (keeps each number's own color). */
+.stat-num, .t3-target-num, .t3-step-val, .wk-sum-num, .chd-ring-value, .sweat-lvl b {
+  font-family: var(--font-block) !important;
+  font-weight: 400 !important;
 }
 
 /* page scroll area sits above the fixed bottom nav */
@@ -76,9 +138,12 @@ img { display: block; }
   color: var(--text);
 }
 .section-link {
+  font-family: var(--font-display);
   font-weight: 700;
   font-size: 13px;
-  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--teal);
   background: none;
   border: none;
 }

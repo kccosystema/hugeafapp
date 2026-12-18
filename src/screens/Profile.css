@@ -18,15 +18,15 @@
 .pf-username { font-weight: 600; font-size: 14px; color: var(--text-dim); margin-top: 2px; }
 .pf-level { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 12px; }
 .pf-level-badge {
-  background: linear-gradient(160deg, var(--accent), #9E1712); color: #fff;
+  background: linear-gradient(160deg, var(--accent), #C9452F); color: #fff;
   font-weight: 800; font-size: 12px; letter-spacing: .04em;
-  padding: 6px 12px; border-radius: 20px;
+  padding: 6px 12px; border-radius: 0;
 }
 .pf-level-sweat { font-weight: 700; font-size: 13px; color: #38bdf8; }
 
 .pf-section { padding: 16px 18px 0; }
 .pf-section-title { font-family: var(--font-display); font-weight: 900; font-size: 15px; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; letter-spacing: .02em; }
-.pf-card { background: var(--surface); border: 1px solid var(--line-soft); border-radius: 16px; overflow: hidden; }
+.pf-card { background: var(--surface); border: 1px solid var(--line-soft); border-radius: 0; overflow: hidden; }
 .pf-row { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; border-bottom: 1px solid var(--line); }
 .pf-row:last-child { border-bottom: none; }
 .pf-row-label { font-weight: 600; font-size: 13px; color: var(--text-dim); }
@@ -34,13 +34,13 @@
 
 .pf-actions { padding: 24px 18px; display: flex; flex-direction: column; gap: 12px; }
 .pf-edit {
-  width: 100%; border: none; background: var(--accent); color: #fff;
-  font-weight: 800; font-size: 16px; padding: 15px; border-radius: 14px;
-  box-shadow: 0 8px 22px rgba(218,42,36,.45);
+  width: 100%; border: none; background: var(--accent); color: var(--ink);
+  font-weight: 800; font-size: 16px; padding: 15px; border-radius: 0;
+  box-shadow: 0 8px 22px rgba(240, 95, 74,.45);
 }
 .pf-signout {
   width: 100%; border: 1px solid rgba(255,255,255,.12); background: var(--surface);
-  color: var(--accent-soft); font-weight: 800; font-size: 15px; padding: 14px; border-radius: 14px;
+  color: var(--accent-soft); font-weight: 800; font-size: 15px; padding: 14px; border-radius: 0;
 }
 .pf-delete {
   width: 100%; margin-top: 8px; border: none; background: none;

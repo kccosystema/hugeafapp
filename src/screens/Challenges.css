@@ -13,25 +13,25 @@
 .ch-active {
   display: flex; gap: 14px; align-items: center;
   background: var(--surface); border: 1px solid var(--line-soft);
-  border-radius: 16px; padding: 12px; text-align: left;
+  border-radius: 0; padding: 12px; text-align: left;
 }
-.ch-active-img { flex: 0 0 72px; width: 72px; height: 72px; border-radius: 12px; object-fit: cover; }
+.ch-active-img { flex: 0 0 72px; width: 72px; height: 72px; border-radius: 0; object-fit: cover; }
 .ch-active-body { flex: 1; min-width: 0; }
 .ch-active-title { font-weight: 800; font-size: 16px; color: #fff; }
-.ch-bar { height: 6px; border-radius: 4px; background: #2A2733; margin: 9px 0 6px; overflow: hidden; }
-.ch-bar-fill { height: 100%; background: var(--accent); border-radius: 4px; }
+.ch-bar { height: 6px; border-radius: 0; background: #2A2733; margin: 9px 0 6px; overflow: hidden; }
+.ch-bar-fill { height: 100%; background: var(--accent); border-radius: 0; }
 .ch-active-meta { font-weight: 600; font-size: 12px; color: var(--text-dim); }
 
 /* browse */
 .ch-browse { padding: 0 18px 8px; display: flex; flex-direction: column; gap: 14px; }
-.ch-card { position: relative; height: 168px; border-radius: 18px; overflow: hidden; border: none; padding: 0; text-align: left; }
+.ch-card { position: relative; height: 168px; border-radius: 0; overflow: hidden; border: none; padding: 0; text-align: left; }
 .ch-card img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; }
 .ch-card-scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,10,13,.1), rgba(11,10,13,.92)); }
 .ch-card-tag {
   position: absolute; top: 12px; left: 12px;
-  background: var(--accent); color: #fff;
+  background: var(--accent); color: var(--ink);
   font-weight: 800; font-size: 10px; letter-spacing: .04em;
-  padding: 5px 9px; border-radius: 7px;
+  padding: 5px 9px; border-radius: 0;
 }
 .ch-card-body { position: absolute; left: 14px; right: 14px; bottom: 13px; }
 .ch-card-title { font-family: var(--font-display); font-weight: 900; font-size: 24px; text-transform: uppercase; color: #fff; line-height: 1; }

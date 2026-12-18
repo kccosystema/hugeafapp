@@ -32,10 +32,10 @@ const MUSCLE_META = {
   Abductors: { key: 'legs', color: '#9B7BFF' },
   Calves: { key: 'calves', color: '#5BC0EB' },
   Shins: { key: 'calves', color: '#5BC0EB' },
-  Custom: { key: 'custom', color: '#DA2A24' },
+  Custom: { key: 'custom', color: '#F05F4A' },
 }
 export function muscleMeta(muscle) {
-  return MUSCLE_META[muscle] || { key: 'body', color: '#DA2A24' }
+  return MUSCLE_META[muscle] || { key: 'body', color: '#F05F4A' }
 }
 
 export function searchExercises(list, query) {

@@ -18,8 +18,8 @@
 .da-list {
   text-align: left;
   background: var(--surface);
-  border: 1px solid rgba(218, 42, 36, 0.28);
-  border-radius: 16px;
+  border: 1px solid rgba(240, 95, 74, 0.28);
+  border-radius: 0;
   padding: 14px 16px;
   margin: 22px 0;
   display: flex; flex-direction: column; gap: 10px;
@@ -32,7 +32,7 @@
 .da-confirm-input {
   width: 100%;
   background: var(--surface); border: 1px solid rgba(255,255,255,.1);
-  border-radius: 12px; padding: 15px;
+  border-radius: 0; padding: 15px;
   font-family: var(--font-body); font-weight: 800; font-size: 16px; letter-spacing: .08em;
   color: #fff; text-align: center; outline: none;
 }
@@ -47,14 +47,14 @@
 }
 .da-delete {
   width: 100%; border: none;
-  background: var(--accent); color: #fff;
-  font-weight: 800; font-size: 16px; padding: 15px; border-radius: 13px;
-  box-shadow: 0 8px 20px rgba(218,42,36,.45);
+  background: var(--accent); color: var(--ink);
+  font-weight: 800; font-size: 16px; padding: 15px; border-radius: 0;
+  box-shadow: 0 8px 20px rgba(240, 95, 74,.45);
 }
 .da-delete:disabled { background: var(--surface); color: var(--text-faint); box-shadow: none; }
 .da-cancel {
   width: 100%; border: 1px solid rgba(255,255,255,.14); background: none;
-  color: #fff; font-weight: 800; font-size: 15px; padding: 14px; border-radius: 13px;
+  color: #fff; font-weight: 800; font-size: 15px; padding: 14px; border-radius: 0;
 }
 
 /* farewell */
@@ -66,5 +66,5 @@
 .da-done-btn {
   margin-top: 30px; min-width: 200px;
   border: none; background: var(--surface); color: #fff; border: 1px solid rgba(255,255,255,.14);
-  font-weight: 800; font-size: 16px; padding: 15px 28px; border-radius: 14px;
+  font-weight: 800; font-size: 16px; padding: 15px 28px; border-radius: 0;
 }

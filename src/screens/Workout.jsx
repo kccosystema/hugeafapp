@@ -455,7 +455,7 @@ export default function Workout() {
       {picking && (
         <Suspense fallback={
           <div style={{ position: 'fixed', inset: 0, zIndex: 100, background: 'rgba(0,0,0,.6)', display: 'flex', alignItems: 'flex-end', justifyContent: 'center' }}>
-            <div style={{ width: '100%', maxWidth: 440, height: '88vh', background: 'var(--bg)', borderRadius: '24px 24px 0 0', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-dim)', fontWeight: 600 }}>
+            <div style={{ width: '100%', maxWidth: 440, height: '88vh', background: 'var(--bg)', borderRadius: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-dim)', fontWeight: 600 }}>
               Loading exercises…
             </div>
           </div>

@@ -30,9 +30,9 @@
 
 .prd-follow {
   margin-top: 16px; width: 100%;
-  border: none; background: var(--accent); color: #fff;
-  font-weight: 800; font-size: 16px; padding: 15px; border-radius: 14px;
-  box-shadow: 0 8px 22px rgba(218,42,36,.45);
+  border: none; background: var(--accent); color: var(--ink);
+  font-weight: 800; font-size: 16px; padding: 15px; border-radius: 0;
+  box-shadow: 0 8px 22px rgba(240, 95, 74,.45);
 }
 .prd-follow.following {
   background: var(--surface);
@@ -46,13 +46,13 @@
   margin-top: 12px;
   display: flex; align-items: center; justify-content: space-between;
   background: var(--surface); border: 1px solid var(--line-soft);
-  border-radius: 14px; padding: 13px 15px;
+  border-radius: 0; padding: 13px 15px;
 }
 .prd-progress-label { font-weight: 600; font-size: 11px; color: var(--text-dim); }
 .prd-progress-week { font-weight: 800; font-size: 16px; color: #fff; margin-top: 2px; }
 .prd-next-week {
   background: var(--accent-tint); color: var(--accent);
-  border: none; border-radius: 10px; padding: 10px 14px;
+  border: none; border-radius: 0; padding: 10px 14px;
   font-weight: 800; font-size: 13px;
 }
 
@@ -65,7 +65,7 @@
 .prd-day {
   background: var(--surface);
   border: 1px solid var(--line-soft);
-  border-radius: 16px;
+  border-radius: 0;
   padding: 14px;
 }
 .prd-day-head { display: flex; align-items: flex-start; justify-content: space-between; }
@@ -76,7 +76,7 @@
 .prd-ex-list { margin: 12px 0; display: flex; flex-direction: column; gap: 2px; }
 .prd-ex { display: flex; align-items: center; gap: 11px; padding: 7px 0; }
 .prd-ex-icon {
-  flex: 0 0 30px; width: 30px; height: 30px; border-radius: 9px;
+  flex: 0 0 30px; width: 30px; height: 30px; border-radius: 0;
   display: flex; align-items: center; justify-content: center;
 }
 .prd-ex-name { flex: 1; font-weight: 700; font-size: 14px; color: #fff; }
@@ -84,8 +84,8 @@
 
 .prd-start {
   width: 100%; margin-top: 4px;
-  border: 1px solid rgba(218,42,36,.3);
+  border: 1px solid rgba(240, 95, 74,.3);
   background: var(--accent-tint); color: var(--accent);
-  font-weight: 800; font-size: 14px; padding: 13px; border-radius: 12px;
+  font-weight: 800; font-size: 14px; padding: 13px; border-radius: 0;
 }
 .prd-start:active { transform: scale(0.99); }

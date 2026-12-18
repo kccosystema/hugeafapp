@@ -20,7 +20,7 @@
 .rs-track::before {
   content: "";
   position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%);
-  height: 6px; border-radius: 4px;
+  height: 6px; border-radius: 0;
   background: linear-gradient(90deg, var(--rs-accent) var(--rs-pct), #2A2733 var(--rs-pct));
 }
 .rs-track input[type="range"] {

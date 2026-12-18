@@ -2,7 +2,7 @@ import './RangeSlider.css'
 
 // 0–100 slider matching the Gym Candy design: label (+ optional icon) on the
 // left, value/100 on the right, pink filled track, white thumb.
-export default function RangeSlider({ label, icon, value, onChange, accent = '#DA2A24' }) {
+export default function RangeSlider({ label, icon, value, onChange, accent = '#F05F4A' }) {
   const v = Number(value) || 0
   return (
     <div className="rs">

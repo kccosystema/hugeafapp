@@ -30,7 +30,7 @@
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
-  border-radius: 16px;
+  border-radius: 0;
   overflow: hidden;
   background: #000;
   border: 1px solid var(--line-soft);
@@ -44,7 +44,7 @@
   margin-top: 18px;
   background: var(--surface);
   border: 1px solid var(--line-soft);
-  border-radius: 16px;
+  border-radius: 0;
   padding: 30px 20px;
   text-align: center;
   color: var(--text-dim);
@@ -59,8 +59,8 @@
   color: #fff;
   font-weight: 800; font-size: 16px;
   padding: 16px;
-  border-radius: 14px;
-  box-shadow: 0 8px 22px rgba(218, 42, 36, 0.45);
+  border-radius: 0;
+  box-shadow: 0 8px 22px rgba(240, 95, 74, 0.45);
   transition: transform 0.1s;
 }
 .exd-add:active { transform: scale(0.99); }
@@ -70,7 +70,7 @@
   margin-top: 18px;
   background: var(--surface);
   border: 1px solid var(--line-soft);
-  border-radius: 16px;
+  border-radius: 0;
   overflow: hidden;
 }
 .exd-fact {
@@ -87,8 +87,8 @@
   margin-top: 16px;
   text-align: center;
   background: var(--surface);
-  border: 1px solid rgba(218,42,36,.3);
-  border-radius: 14px;
+  border: 1px solid rgba(240, 95, 74,.3);
+  border-radius: 0;
   padding: 15px;
   color: var(--accent);
   font-weight: 800; font-size: 15px;
